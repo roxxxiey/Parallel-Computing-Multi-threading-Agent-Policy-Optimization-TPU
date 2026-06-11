@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+.DS_Store
+
+# Generated experiment artifacts are intentionally kept, temporary QA files are not.
+**/results/rendered/
+**/results/*.pdf
+**/reports/_rendered/
+

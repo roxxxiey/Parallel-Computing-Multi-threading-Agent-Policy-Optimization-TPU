@@ -1,0 +1,10 @@
+strategy,spawn_probability,episodes,successes,success_rate,mean_steps_success,mean_steps_all,mean_spawned_bots
+balanced,0.005,40,12,0.3,148.66666666666666,139.175,3.075
+balanced,0.02,40,7,0.175,91.57142857142857,76.2,7.2
+balanced,0.05,40,7,0.175,50,44.85,10.25
+right_priority,0.005,40,12,0.3,141.08333333333334,147.55,3.65
+right_priority,0.02,40,4,0.1,47.25,56.45,5.45
+right_priority,0.05,40,2,0.05,66,51.075,11.875
+shortest_path,0.005,40,37,0.925,37.08108108108108,36.225,1.025
+shortest_path,0.02,40,32,0.8,35.6875,34.325,3.425
+shortest_path,0.05,40,23,0.575,35.73913043478261,30.625,7.225
